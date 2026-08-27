@@ -7,10 +7,10 @@ import itertools
 import sys
 import os
 
-from modules.data_processing import validate_data, load_sample_data
-from modules.statistics import calculate_descriptive_stats
-from modules.f_test import run_f_test
-from modules.quality_analysis import get_recommendations
+from api.modules.data_processing import validate_data, load_sample_data
+from api.modules.statistics import calculate_descriptive_stats
+from api.modules.f_test import run_f_test
+from api.modules.quality_analysis import get_recommendations
 
 app = FastAPI(title="Manufacturing F-Test API")
 
