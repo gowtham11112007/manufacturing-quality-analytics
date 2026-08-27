@@ -1,7 +1,7 @@
-fastapi==0.115.6
-pydantic==2.10.3
-python-multipart==0.0.19
-pandas==2.2.3
-numpy==2.2.0
-scipy==1.14.1
-uvicorn==0.34.0
+fastapi
+pydantic<2.10.0
+python-multipart
+pandas
+numpy<2.0.0
+scipy
+uvicorn
