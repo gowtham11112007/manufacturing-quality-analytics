@@ -22,14 +22,14 @@ function App() {
     setLoading(true);
     setError(null);
     try {
-      const response = await axios.get(`http://127.0.0.1:8000/api/sample?dataset_name=${selectedDataset}`);
+      const response = await axios.get(`/api/sample?dataset_name=${selectedDataset}`);
       
       const formData = new FormData();
       formData.append('raw_csv', response.data.raw_csv);
       formData.append('batch_col', 'Batch');
       formData.append('measurement_col', 'Measurement');
       
-      const analysis = await axios.post('http://127.0.0.1:8000/api/analyze', formData);
+      const analysis = await axios.post('/api/analyze', formData);
       setData(analysis.data);
     } catch (err) {
       setError(err.response?.data?.detail || err.message);
@@ -49,7 +49,7 @@ function App() {
       formData.append('batch_col', 'Batch');
       formData.append('measurement_col', 'Measurement');
       
-      const analysis = await axios.post('http://127.0.0.1:8000/api/analyze', formData);
+      const analysis = await axios.post('/api/analyze', formData);
       setData(analysis.data);
     } catch (err) {
       setError(err.response?.data?.detail || err.message);

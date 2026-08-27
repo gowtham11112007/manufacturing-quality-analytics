@@ -7,9 +7,6 @@ import itertools
 import sys
 import os
 
-# Add parent directory to path so we can import from modules
-sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-
 from modules.data_processing import validate_data, load_sample_data
 from modules.statistics import calculate_descriptive_stats
 from modules.f_test import run_f_test
