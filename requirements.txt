@@ -1,7 +1,0 @@
-fastapi
-pydantic<2.10.0
-python-multipart
-pandas
-numpy<2.0.0
-scipy
-uvicorn

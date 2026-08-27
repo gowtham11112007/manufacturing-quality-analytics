@@ -1,0 +1,18 @@
+[project]
+name = "manufacturing-quality-analytics"
+version = "0.1.0"
+description = "Manufacturing Quality Analytics Dashboard"
+readme = "README.md"
+requires-python = ">=3.9, <3.13"
+dependencies = [
+    "fastapi>=0.100.0",
+    "pydantic>=2.0.0",
+    "python-multipart>=0.0.19",
+    "pandas>=2.0.0",
+    "numpy<2.0.0",
+    "scipy>=1.10.0",
+    "uvicorn>=0.30.0"
+]
+
+[tool.vercel]
+entrypoint = "api/index.py"
