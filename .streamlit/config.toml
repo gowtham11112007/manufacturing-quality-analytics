@@ -1,0 +1,15 @@
+[theme]
+# Primary color (used for buttons, selectbox highlight, etc)
+primaryColor = "#1E40AF"
+
+# Background color for the main content area
+backgroundColor = "#F8FAFC"
+
+# Background color for sidebar and most interactive widgets
+secondaryBackgroundColor = "#E9EEF6"
+
+# Color used for almost all text
+textColor = "#1E3A8A"
+
+# Font family for all text in the app
+font = "sans serif"
